@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-movie-700-799",
+  "kind": "movie",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-movie-700-799/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-movie-700-799/",
+  "status": "planned"
+}
